@@ -1,6 +1,6 @@
 # ECCOLO – lo scaffale parlante
 
-[**Scarica l'ultima versione (APK)**](https://github.com/arturolintelligenzadelfuturo-hub/Eccolo--Lo-scaffale-Parlante/releases/latest) · [Sostieni il progetto con una donazione](https://www.paypal.com/paypalme/ArturoDelFuturo)
+[**Scarica l'ultima versione (APK)**](https://github.com/arturolintelligenzadelfuturo-hub/Eccolo--Lo-scaffale-Parlante/releases/latest) · [Sostieni il progetto con una donazione](https://www.paypal.com/paypalme/ArturoDelFuturo) · [**Sito web: Arturo Project Studio**](https://arturoprojectstudio.com)
 
 App Android gratuita per tabaccherie, edicole e altri negozi che fanno da punto di ritiro pacchi.
 Il cliente dice il suo nome e il tablet gli dice, a voce e sullo schermo, in quale casella trova il pacco.
@@ -39,6 +39,8 @@ con i campi `storeFile`, `storePassword`, `keyAlias`, `keyPassword`. Quel file n
 Chi pubblica una versione modificata cambi `repo_aggiornamenti` in `scaffale-android/android/app/build.gradle`, `app/progetto.js`, nome e logo.
 
 ## English
+[**Download the latest version (APK)**](https://github.com/arturolintelligenzadelfuturo-hub/Eccolo--Lo-scaffale-Parlante/releases/latest) · [Support the project with a donation](https://www.paypal.com/paypalme/ArturoDelFuturo) · [**Website: Arturo Project Studio**](https://arturoprojectstudio.com)
+
 ECCOLO is a free Android app for shops that act as parcel pickup points: customers say their name and the tablet tells them
 which shelf slot holds their parcel. Shop data stays on the shop's devices; the internet is used only to fetch updates from this page
 (you can turn that off). Italian and English. Download the APK from the latest release, or build it with the commands above.
