@@ -1,0 +1,7 @@
+node_modules/
+scaffale-android/www/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties

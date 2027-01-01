@@ -1,0 +1,10 @@
+{
+  "appId": "ca.arturoproject.scaffaleparlante",
+  "appName": "ECCOLO",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0b7472",
+    "webContentsDebuggingEnabled": false,
+    "allowMixedContent": false
+  }
+}
